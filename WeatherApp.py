@@ -1,7 +1,7 @@
 # Create a weather app in python using an API and PyQt5
 import sys
 import requests
-# API Key: 7085d26cadb421bbc3cdfd61707c1762
+# API Key: 
 from PyQt5.QtWidgets import QApplication, QWidget, QLabel, QLineEdit, QPushButton, QVBoxLayout
 from PyQt5.QtCore import Qt
 
